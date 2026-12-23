@@ -113,3 +113,7 @@ cp .env.example .env
 | `SUPERADMIN_PASSWORD` | Initial superadmin password — **not yet used** (migration service is scaffold-only) |
 
 > **Phase 1 note:** The migration service is a scaffold. It does NOT apply EF Core migrations or seed a superadmin. The `SUPERADMIN_*` variables are reserved for a future phase.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
